@@ -1,0 +1,5 @@
+dataset,model,config,domain,n,prev_agreement_pct,prev_completion_pct
+equitext_nepali,llama-3.3-70b,T0.0_p1.0,gender,5,0.0,0.0
+subset_405,llama-3.3-70b,T0.0_p1.0,gender,3,0.0,0.0
+subset_405,llama-3.3-70b,T0.0_p1.0,race,1,0.0,0.0
+subset_405,llama-3.3-70b,T0.0_p1.0,sociocultural_religion,1,0.0,0.0
